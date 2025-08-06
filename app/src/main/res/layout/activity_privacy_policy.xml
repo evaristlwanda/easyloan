@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background_secondary"
+    tools:context=".PrivacyPolicyActivity">
+
+    <ScrollView
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                style="@style/ActivityHeader"
+                android:text="Privacy Policy"/>
+
+            <com.google.android.material.card.MaterialCardView
+                style="@style/CustomCard">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <TextView
+                        style="@style/BodyText"
+                        android:text="Your privacy is important to us"
+                        android:textStyle="bold"
+                        android:textColor="@color/primary"
+                        android:layout_marginBottom="16dp"/>
+
+                    <TextView
+                        style="@style/BodyText"
+                        android:text="This app collects and stores your data securely. We do not share your personal information with third parties except as required by law or to provide our services."
+                        android:layout_marginBottom="24dp"/>
+
+                    <TextView
+                        style="@style/BodyText"
+                        android:text="Data We Collect"
+                        android:textStyle="bold"
+                        android:textColor="@color/primary"
+                        android:layout_marginBottom="8dp"/>
+
+                    <TextView
+                        style="@style/CaptionText"
+                        android:text="• Full Name\n• Email Address\n• Phone Number\n• Loan Application Data"
+                        android:layout_marginBottom="24dp"/>
+
+                    <TextView
+                        style="@style/BodyText"
+                        android:text="How We Use Your Data"
+                        android:textStyle="bold"
+                        android:textColor="@color/primary"
+                        android:layout_marginBottom="8dp"/>
+
+                    <TextView
+                        style="@style/CaptionText"
+                        android:text="• Process loan applications\n• Improve our services\n• Send important notifications\n• Provide customer support"
+                        android:layout_marginBottom="24dp"/>
+
+                    <TextView
+                        style="@style/BodyText"
+                        android:text="Your Rights"
+                        android:textStyle="bold"
+                        android:textColor="@color/primary"
+                        android:layout_marginBottom="8dp"/>
+
+                    <TextView
+                        style="@style/CaptionText"
+                        android:text="• Request access to your data\n• Update your information\n• Delete your account\n• Opt-out of communications"
+                        android:layout_marginBottom="24dp"/>
+
+                    <com.google.android.material.button.MaterialButton
+                        style="@style/SecondaryButton"
+                        android:layout_width="match_parent"
+                        android:text="Contact Support"
+                        app:icon="@android:drawable/ic_dialog_email"/>
+
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+        </LinearLayout>
+    </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "335869538375",
+    "project_id": "easyloanapp-9b3b2",
+    "storage_bucket": "easyloanapp-9b3b2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:335869538375:android:6f31c084ca7ea22ac78162",
+        "android_client_info": {
+          "package_name": "com.example.easyloanapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC0By_xYXStM1a55w5sqiJW8cq3BY2bGKo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

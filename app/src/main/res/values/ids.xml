@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="btnApply" type="id" />
+    <item name="editBankAccount" type="id" />
+    <item name="durationOther" type="id" />
+    <item name="duration24" type="id" />
+    <item name="duration18" type="id" />
+    <item name="duration12" type="id" />
+    <item name="duration6" type="id" />
+    <item name="btnPlus" type="id" />
+    <item name="txtAmount" type="id" />
+    <item name="btnMinus" type="id" />
+    <item name="listViewHistory" type="id" />
+    <item name="progressBar" type="id" />
+    <item name="editRemark" type="id" />
+    <item name="loanStatus" type="id" />
+    <item name="cardCalculator" type="id" />
+    <item name="txtTotalLoans" type="id" />
+    <item name="txtTotalDebit" type="id" />
+</resources>
